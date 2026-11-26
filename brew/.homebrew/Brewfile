@@ -41,6 +41,7 @@ brew 'luarocks'
 brew 'qemu'
 cask 'virtualbox'
 cask 'docker-desktop'
+cask 'utm'
 
 # api clients
 
@@ -54,6 +55,7 @@ cask 'google-chrome'
 cask 'ungoogled-chromium'
 cask 'firefox'
 cask 'librewolf'
+cask 'ladybird'
 
 # make & co
 
@@ -97,6 +99,7 @@ brew 'opencode'
 cask 'opencode-desktop'
 brew 'llmfit'
 cask 'lm-studio'
+cask 'google-gemini'
 
 # databases
 
