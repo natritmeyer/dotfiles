@@ -2,9 +2,9 @@
 {
   "agent": {
     "default_model": {
-      "enable_thinking": true,
-      "model": "qwen3:14b",
-      "provider": "ollama",
+      "enable_thinking": false,
+      "model": "qwen/qwen3.5-9b",
+      "provider": "lmstudio",
     },
     "default_profile": "write",
     "dock": "right",
@@ -22,7 +22,7 @@
     "opencode": {
       "default_config_options": {
         "mode": "build",
-        "effort": "max",
+        "effort": "high",
         "model": "opencode/beam-free",
       },
       "type": "registry",
