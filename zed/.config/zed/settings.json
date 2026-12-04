@@ -23,7 +23,7 @@
       "default_config_options": {
         "mode": "build",
         "effort": "high",
-        "model": "opencode/beam-free",
+        "model": "opencode/deepseek-v4.1-flash-free",
       },
       "type": "registry",
     },
@@ -53,7 +53,7 @@
   },
   "auto_update": true,
   "base_keymap": "Zed",
-  "buffer_font_family": "JetBrainsMonoNL Nerd Font",
+  "buffer_font_family": "CommitMono",
   "buffer_font_features": {
     "calt": false,
   },
@@ -182,7 +182,8 @@
     "show_diagnostics": "all",
   },
   "terminal": {
-    "font_family": "JetBrainsMono Nerd Font",
+    // "font_family": "JetBrainsMono Nerd Font",
+    "font_family": "CommitMono",
     "font_size": 14.0,
     "font_weight": 300.0,
     "starts_open": false,

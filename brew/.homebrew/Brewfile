@@ -14,8 +14,12 @@ brew 'fastfetch'
 
 cask 'ghostty'
 brew 'starship'
+
+# fonts
+
 cask 'font-fira-code'
 cask 'font-jetbrains-mono-nerd-font'
+cask 'font-commit-mono'
 
 # git
 
