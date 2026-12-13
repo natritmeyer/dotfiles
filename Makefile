@@ -18,6 +18,7 @@ update:
 	@brew upgrade --yes --cask --greedy
 	@brew cleanup --prune=all
 	@brew doctor
+	@softwareupdate --list
 
 map.light := false
 map.dark  := true
