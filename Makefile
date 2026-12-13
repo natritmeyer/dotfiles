@@ -11,13 +11,15 @@ stow:
 	@stow ghostty git gpg nvim opencode zed zeta-model zsh
 
 update:
+	@rustup self update
 	@rustup update
 	@brew update
 	@brew bundle -g
 	@brew upgrade --yes
 	@brew upgrade --yes --cask --greedy
 	@brew cleanup --prune=all
-	@brew doctor
+	@brew autoremove
+	@-brew doctor
 	@softwareupdate --list
 
 map.light := false
