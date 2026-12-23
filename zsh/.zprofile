@@ -2,6 +2,10 @@
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+# docker
+
+export PATH="$PATH:/Users/nat/.docker/bin"
+
 # ruby
 
 export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
